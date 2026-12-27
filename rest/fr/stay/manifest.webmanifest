@@ -1,0 +1,80 @@
+{
+ "id": "./",
+ "name": "Halcyon Rest · Votre séjour",
+ "short_name": "Halcyon Rest",
+ "description": "Votre application de séjour privée Halcyon Rest : enregistrement, petit-déjeuner, échanges avec vos hôtes et guide de la maison.",
+ "lang": "fr",
+ "dir": "ltr",
+ "start_url": "./?app=1",
+ "scope": "./",
+ "display": "standalone",
+ "display_override": [
+  "standalone",
+  "minimal-ui"
+ ],
+ "orientation": "portrait",
+ "theme_color": "#10292C",
+ "background_color": "#F5EFE4",
+ "categories": [
+  "travel",
+  "lifestyle"
+ ],
+ "icons": [
+  {
+   "src": "/rest/assets/brand/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/rest/assets/brand/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/rest/assets/brand/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/rest/assets/brand/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Chat",
+   "url": "./?app=1&tab=chat",
+   "icons": [
+    {
+     "src": "/rest/assets/brand/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Petit-déjeuner",
+   "url": "./?app=1&go=breakfast",
+   "icons": [
+    {
+     "src": "/rest/assets/brand/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "Addition",
+   "url": "./?app=1&tab=bill",
+   "icons": [
+    {
+     "src": "/rest/assets/brand/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}
